@@ -73,13 +73,3 @@ body {
   text-decoration: underline;
 }
 
-.icons {
-  display: flex;
-  gap: 18px;
-  align-items: center;
-}
-
-.icon {
-  width: 26px;
-  height: 26px;
-}
